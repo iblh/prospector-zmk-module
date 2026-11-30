@@ -81,7 +81,7 @@ def find_lvgl_dir(cache_dir: Path, explicit: Path | None = None) -> Path | None:
         [
             cache_dir / "zmk-workspace" / "modules" / "lib" / "gui" / "lvgl",
             REPO_ROOT.parent / "zmk-workspace" / "modules" / "lib" / "gui" / "lvgl",
-            REPO_ROOT.parent / "charybdis-wireless-mini-zmk-firmware" / "modules" / "lib" / "gui" / "lvgl",
+            REPO_ROOT.parent / "prospector-zmk-config" / "modules" / "lib" / "gui" / "lvgl",
         ]
     )
 
